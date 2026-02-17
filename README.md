@@ -106,4 +106,9 @@ Start your development server:
 ```bash
 npm start
 ```
-Your API will be available at `http://localhost:3000`
+Your API will be available at `http://localhost:3000` 
+
+## Postman API Documentation
+
+Public URL:
+https://documenter.getpostman.com/view/52277942/2sBXcDFLYs
